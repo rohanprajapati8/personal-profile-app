@@ -1,0 +1,20 @@
+{
+  "name": "personal-profile-app",
+  "version": "1.0.0",
+  "description": "A personal profile app with an Express server and a JSON API.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "profile"
+  ],
+  "author": "Rohan Prajapati",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
